@@ -3,18 +3,21 @@ h5search -- a tool that can index and query a large collection of HDF5 files and
 
 # Usage
 
-*  h5search [-r] [directory or file] [mapping.yml] [] query
-*  h5search -c index.h5 or elastic search endpoint URL
+*  h5search [-agdrs] [directory or file] [mapping.yml] [] query
+*  h5search -c index.h5 or Elastic search endpoint URL
 
 # Description 
 
-  h5search tool utilizes H5Q APIs. 
+  h5search tool utilizes H5Q APIs. Query is a regular expression but can be SQL. Contribution for other query language (e.g., OPeNDAP constraint expression, MATLAB, Perl, IDL, etc.) support is welcome.
+  
+  If HDF5 is built with S3/Hadoop VFD, h5search can index and query files in S3/Hadoop. 
 
-*   -c Create index. By default, index file will be index.h5. 
-*   -r Recursively search directory
-*   -g group only
 *   -a attribute only
-*   -s Use SQL syntax for query
+*   -c create index. By default, index file will be index.h5. 
 *   -d dataset name only
+*   -g group only
+*   -r recursively search directory
+*   -s use SQL syntax for query
 
+  
 
