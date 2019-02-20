@@ -1,7 +1,16 @@
-# h5search
-h5search is a tool that can index and query a collection of HDF5 files and sends result 
-Usage:
+# NAME
+h5search -- a tool that can index and query a large collection of HDF5 files and sends result 
 
-  $h5search [directory or file] [mapping.xml] [] query
+# Usage
+
+  $h5search [-r] [directory or file] [mapping.yml] [] query
   $h5search -c index.h5 or elastic search URL
+
+# Description 
+
+  -r Recursively search directory
+  -g group only
+  -a attribute only
+  -d dataset name only
+
 
