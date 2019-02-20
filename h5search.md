@@ -14,6 +14,7 @@ h5search -- a tool that can index and query a large collection of HDF5 files and
 *   -r Recursively search directory
 *   -g group only
 *   -a attribute only
+*   -s Use SQL syntax for query
 *   -d dataset name only
 
 
