@@ -10,6 +10,7 @@ h5search -- a tool that can index and query a large collection of HDF5 files and
 
   h5search tool utilizes H5Q APIs. 
 
+*   -c Create index. By default, index file will be index.h5. 
 *   -r Recursively search directory
 *   -g group only
 *   -a attribute only
