@@ -3,8 +3,8 @@ h5search -- a tool that can index and query a large collection of HDF5 files and
 
 # Usage
 
-  $h5search [-r] [directory or file] [mapping.yml] [] query
-  $h5search -c index.h5 or elastic search endpoint URL
+*  h5search [-r] [directory or file] [mapping.yml] [] query
+*  h5search -c index.h5 or elastic search endpoint URL
 
 # Description 
 
