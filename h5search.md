@@ -1,5 +1,5 @@
 # NAME
-h5search -- a tool that can index and query a large collection of HDF5 files and sends result to Elastic Search and other Bigdata processing friendly format.
+h5search -- a tool that can index and query a large collection of HDF5 files and send query result to Elastic Search and other Bigdata processing friendly format.
 
 # Usage
 
