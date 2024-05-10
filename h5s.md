@@ -1,5 +1,5 @@
 # NAME
-h5s -- a tool that can index and query a large collection of HDF5 files and send query result to Elastic Search or other Bigdata format.
+h5s -- a tool that can index and query a large collection of HDF5 files and export data to Elasticsearch or other Vector database format.
 
 # Usage
 
